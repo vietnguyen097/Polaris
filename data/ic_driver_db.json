@@ -1,0 +1,112 @@
+{
+  "version": "1.0",
+  "drivers": [
+    {
+      "group": "Stepper Driver",
+      "keywords": ["A4988", "DRV8825", "DRV8824"],
+      "load_type": "Stepper Motor (NEMA 14/17)",
+      "default_preset": "NEMA 17 (Standard)",
+      "power_pins": ["1A", "1B", "2A", "2B", "VMOT", "GND", "PGND"],
+      "logic_pins": ["STEP", "DIR", "EN", "ENABLE", "MS1", "MS2", "MS3", "RESET", "SLEEP", "FAULT"],
+      "typical_current_a": 1.5,
+      "peak_current_a": 2.2,
+      "delta_t_c": 15.0
+    },
+    {
+      "group": "Stepper Driver",
+      "keywords": ["TMC2208", "TMC2209", "TMC2225", "TMC5160"],
+      "load_type": "Stepper Motor (Silent/High)",
+      "default_preset": "NEMA 17 (High Torque)",
+      "power_pins": ["OA1", "OA2", "OB1", "OB2", "VM", "VMOT", "M1A", "M1B", "M2A", "M2B", "BR", "BM", "GND"],
+      "logic_pins": ["STEP", "DIR", "EN", "ENN", "PDN", "PDN_UART", "TX", "RX", "SCK", "SDI", "SDO", "CSN", "MS1", "MS2", "DIAG", "INDEX", "CLK"],
+      "typical_current_a": 1.8,
+      "peak_current_a": 2.5,
+      "delta_t_c": 15.0,
+      "overrides": {
+        "TMC5160": {
+          "typical_current_a": 3.5,
+          "peak_current_a": 4.5,
+          "default_preset": "NEMA 23 (CNC Medium)",
+          "delta_t_c": 20.0
+        }
+      }
+    },
+    {
+      "group": "Stepper Driver",
+      "keywords": ["TB6600", "DM542"],
+      "load_type": "Stepper Motor (NEMA 23)",
+      "default_preset": "NEMA 23 (CNC Medium)",
+      "power_pins": ["A+", "A-", "B+", "B-", "VCC", "GND", "V+"],
+      "logic_pins": ["PUL+", "PUL-", "DIR+", "DIR-", "ENA", "ENA+", "ENA-"],
+      "typical_current_a": 3.0,
+      "peak_current_a": 4.2,
+      "delta_t_c": 20.0
+    },
+    {
+      "group": "H-Bridge (DC / Stepper)",
+      "keywords": ["L298N", "L298P", "L298"],
+      "load_type": "DC Motor (2-ch) / Stepper",
+      "default_preset": "JGA25-370 (Mini Robot)",
+      "power_pins": ["OUT1", "OUT2", "OUT3", "OUT4", "VS", "SENSE", "SENSE_A", "SENSE_B", "GND"],
+      "logic_pins": ["IN1", "IN2", "IN3", "IN4", "ENA", "ENB", "VSS"],
+      "typical_current_a": 2.0,
+      "peak_current_a": 3.0,
+      "delta_t_c": 15.0
+    },
+    {
+      "group": "H-Bridge (Mini DC)",
+      "keywords": ["L293D", "L9110", "DRV8833", "TB6612FNG", "TB6612"],
+      "load_type": "Mini DC Motor / 28BYJ-48",
+      "default_preset": "N20 Micro Metal Gear",
+      "power_pins": ["AO1", "AO2", "BO1", "BO2", "VM", "OUT1", "OUT2", "OUT3", "OUT4", "OA1", "OA2", "OB1", "OB2", "PGND"],
+      "logic_pins": ["AIN1", "AIN2", "BIN1", "BIN2", "PWMA", "PWMB", "STBY", "IN1", "IN2", "IN3", "IN4", "SLEEP", "FAULT"],
+      "typical_current_a": 1.0,
+      "peak_current_a": 1.5,
+      "delta_t_c": 10.0
+    },
+    {
+      "group": "High-Power H-Bridge",
+      "keywords": ["BTS7960", "IBT-2", "VNH2SP30", "IFX007T"],
+      "load_type": "High-Power DC Motor (RS-775 / Vehicle)",
+      "default_preset": "RS-540 / RS-550 / 775",
+      "power_pins": ["M+", "M-", "B+", "B-", "OUTA", "OUTB", "OUT", "VCC", "GND", "VS"],
+      "logic_pins": ["RPWM", "LPWM", "R_EN", "L_EN", "IS", "R_IS", "L_IS", "PWM", "INA", "INB", "EN"],
+      "typical_current_a": 10.0,
+      "peak_current_a": 20.0,
+      "delta_t_c": 20.0
+    },
+    {
+      "group": "BLDC / 3-Phase Driver",
+      "keywords": ["DRV8301", "DRV8313", "EG2133", "IR2104", "SIMPLEFOC", "L6234"],
+      "load_type": "3-Phase BLDC Motor",
+      "default_preset": "BLDC 2804 / 4010 (FOC Robot)",
+      "power_pins": ["U", "V", "W", "PHASE_A", "PHASE_B", "PHASE_C", "VM", "GHA", "GHB", "GHC", "GLA", "GLB", "GLC", "OUT1", "OUT2", "OUT3", "PVDD"],
+      "logic_pins": ["INHA", "INLA", "INHB", "INLB", "INHC", "INLC", "PWM", "EN", "HALL_A", "HALL_B", "HALL_C", "IN1", "IN2", "IN3", "EN1", "EN2", "EN3"],
+      "typical_current_a": 5.0,
+      "peak_current_a": 15.0,
+      "delta_t_c": 20.0
+    },
+    {
+      "group": "Darlington / Transistor Array",
+      "keywords": ["ULN2003", "ULN2803"],
+      "load_type": "Stepper 28BYJ-48 / Relay",
+      "default_preset": "28BYJ-48 (5V / 12V)",
+      "power_pins": ["OUT1", "OUT2", "OUT3", "OUT4", "OUT5", "OUT6", "OUT7", "OUT8", "COM", "1C", "2C", "3C", "4C", "5C", "6C", "7C", "8C"],
+      "logic_pins": ["IN1", "IN2", "IN3", "IN4", "IN5", "IN6", "IN7", "IN8", "1B", "2B", "3B", "4B", "5B", "6B", "7B", "8B"],
+      "typical_current_a": 0.5,
+      "peak_current_a": 0.5,
+      "delta_t_c": 10.0
+    },
+    {
+      "group": "Power MOSFET",
+      "keywords": ["IRFZ44N", "IRF3205", "IRLML", "AO3400", "IRLZ44", "SI2302", "FQP30N06"],
+      "load_type": "Solenoid / Motor / High-Power Switch",
+      "default_preset": "Solenoid Valve / Lock (12V)",
+      "power_pins": ["D", "S", "DRAIN", "SOURCE"],
+      "logic_pins": ["G", "GATE"],
+      "typical_current_a": 3.0,
+      "peak_current_a": 10.0,
+      "delta_t_c": 15.0
+    }
+  ]
+}

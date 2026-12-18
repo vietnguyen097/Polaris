@@ -1,0 +1,36 @@
+# Python & Virtual Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# PyInstaller & Release Artifacts (keep Polaris.spec & Polaris-Setup.spec tracked)
+/build/
+/dist/*
+!/dist/Polaris-v*.exe
+!/dist/Polaris-Setup-v*.exe
+
+# Rust (keep core_rust/Cargo.lock tracked for binary crate)
+**/target/
+**/*.rs.bk
+*.pdb
+
+# Polaris & KiCad Temporary Files
+*.polaris_diff.json
+*-backups/
+*.kicad_pcb-bak
+*.lck
+fp-info-cache
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/

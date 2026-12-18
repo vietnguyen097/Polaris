@@ -1,0 +1,197 @@
+{
+  "version": "1.0",
+  "presets": [
+    {
+      "category": "Stepper Motor",
+      "name": "28BYJ-48 (5V / 12V)",
+      "typical_current_a": 0.25,
+      "stall_current_a": 0.4,
+      "delta_t_c": 10.0,
+      "recommended_width_mm": 0.3
+    },
+    {
+      "category": "Stepper Motor",
+      "name": "NEMA 14 (Small)",
+      "typical_current_a": 0.65,
+      "stall_current_a": 1.0,
+      "delta_t_c": 10.0,
+      "recommended_width_mm": 0.4
+    },
+    {
+      "category": "Stepper Motor",
+      "name": "NEMA 17 (Standard)",
+      "typical_current_a": 1.5,
+      "stall_current_a": 2.0,
+      "delta_t_c": 15.0,
+      "recommended_width_mm": 0.9
+    },
+    {
+      "category": "Stepper Motor",
+      "name": "NEMA 17 (High Torque)",
+      "typical_current_a": 2.0,
+      "stall_current_a": 2.5,
+      "delta_t_c": 20.0,
+      "recommended_width_mm": 1.2
+    },
+    {
+      "category": "Stepper Motor",
+      "name": "NEMA 23 (CNC Medium)",
+      "typical_current_a": 3.5,
+      "stall_current_a": 5.0,
+      "delta_t_c": 20.0,
+      "recommended_width_mm": 2.5
+    },
+    {
+      "category": "Stepper Motor",
+      "name": "NEMA 34 (Industrial CNC)",
+      "typical_current_a": 5.5,
+      "stall_current_a": 8.0,
+      "delta_t_c": 20.0,
+      "recommended_width_mm": 4.0
+    },
+    {
+      "category": "RC Servo",
+      "name": "SG90 / MG90S (Micro)",
+      "typical_current_a": 0.4,
+      "stall_current_a": 0.8,
+      "delta_t_c": 10.0,
+      "recommended_width_mm": 0.4
+    },
+    {
+      "category": "RC Servo",
+      "name": "MG995 / MG996R (Standard)",
+      "typical_current_a": 0.7,
+      "stall_current_a": 2.5,
+      "delta_t_c": 15.0,
+      "recommended_width_mm": 1.1
+    },
+    {
+      "category": "RC Servo",
+      "name": "DS3218 / 20-35kg (High Torque)",
+      "typical_current_a": 1.5,
+      "stall_current_a": 3.5,
+      "delta_t_c": 20.0,
+      "recommended_width_mm": 1.8
+    },
+    {
+      "category": "Brushed DC Motor",
+      "name": "N20 Micro Metal Gear",
+      "typical_current_a": 0.2,
+      "stall_current_a": 1.3,
+      "delta_t_c": 10.0,
+      "recommended_width_mm": 0.6
+    },
+    {
+      "category": "Brushed DC Motor",
+      "name": "JGA25-370 (Mini Robot)",
+      "typical_current_a": 0.8,
+      "stall_current_a": 2.5,
+      "delta_t_c": 15.0,
+      "recommended_width_mm": 1.2
+    },
+    {
+      "category": "Brushed DC Motor",
+      "name": "GA37 / JGB37-520",
+      "typical_current_a": 1.2,
+      "stall_current_a": 4.5,
+      "delta_t_c": 20.0,
+      "recommended_width_mm": 2.2
+    },
+    {
+      "category": "Brushed DC Motor",
+      "name": "RS-540 / RS-550 / 775",
+      "typical_current_a": 4.5,
+      "stall_current_a": 15.0,
+      "delta_t_c": 20.0,
+      "recommended_width_mm": 5.0
+    },
+    {
+      "category": "BLDC Motor",
+      "name": "BLDC 2204 / 2212 (Gimbal/Drone)",
+      "typical_current_a": 3.0,
+      "stall_current_a": 15.0,
+      "delta_t_c": 20.0,
+      "recommended_width_mm": 3.0
+    },
+    {
+      "category": "BLDC Motor",
+      "name": "BLDC 2804 / 4010 (FOC Robot)",
+      "typical_current_a": 4.0,
+      "stall_current_a": 10.0,
+      "delta_t_c": 20.0,
+      "recommended_width_mm": 3.0
+    },
+    {
+      "category": "Actuator / Load",
+      "name": "Relay 5V / 12V (SRD)",
+      "typical_current_a": 0.08,
+      "stall_current_a": 0.15,
+      "delta_t_c": 10.0,
+      "recommended_width_mm": 0.3
+    },
+    {
+      "category": "Actuator / Load",
+      "name": "Solenoid Valve / Lock (12V)",
+      "typical_current_a": 0.8,
+      "stall_current_a": 1.5,
+      "delta_t_c": 15.0,
+      "recommended_width_mm": 0.8
+    },
+    {
+      "category": "Actuator / Load",
+      "name": "Mini Water Pump 12V / Fan 120mm",
+      "typical_current_a": 0.5,
+      "stall_current_a": 1.5,
+      "delta_t_c": 10.0,
+      "recommended_width_mm": 0.6
+    },
+    {
+      "category": "Actuator / Load",
+      "name": "LED Strip WS2812B (30-60 LEDs)",
+      "typical_current_a": 2.0,
+      "stall_current_a": 3.5,
+      "delta_t_c": 15.0,
+      "recommended_width_mm": 1.2
+    },
+    {
+      "category": "Actuator / Load",
+      "name": "3D Printer Hotend / Heater Cartridge (40W)",
+      "typical_current_a": 1.7,
+      "stall_current_a": 3.3,
+      "delta_t_c": 20.0,
+      "recommended_width_mm": 1.4
+    },
+    {
+      "category": "Actuator / Load",
+      "name": "Heated Bed / Peltier TEC1-12706 (60W)",
+      "typical_current_a": 5.0,
+      "stall_current_a": 6.5,
+      "delta_t_c": 25.0,
+      "recommended_width_mm": 3.2
+    },
+    {
+      "category": "BLDC Motor",
+      "name": "BLDC High-Power ESC (48V / 20A)",
+      "typical_current_a": 8.0,
+      "stall_current_a": 20.0,
+      "delta_t_c": 25.0,
+      "recommended_width_mm": 5.0
+    },
+    {
+      "category": "Power Rail",
+      "name": "Logic Rail 3.3V / 5V (1A)",
+      "typical_current_a": 1.0,
+      "stall_current_a": 1.5,
+      "delta_t_c": 10.0,
+      "recommended_width_mm": 0.5
+    },
+    {
+      "category": "Power Rail",
+      "name": "Industrial 24V / 48V Bus (4A)",
+      "typical_current_a": 4.0,
+      "stall_current_a": 6.0,
+      "delta_t_c": 20.0,
+      "recommended_width_mm": 2.5
+    }
+  ]
+}
